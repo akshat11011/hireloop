@@ -22,4 +22,4 @@ Rules: no fabricated claims on the CV; no `Co-Authored-By: Claude` lines in comm
 
 ## Phase 3: CVs
 - [x] MERN CV: MERN/CV/Akshat_Pandey_MERN_Stack_CV.html + .pdf (1 page, ShopNest + HireLoop only)
-- [ ] React Native CV (`Oolka/CV`): mobile-only FinTrack + ChatWave
+- [x] React Native CV: Oolka/CV (mobile-only FinTrack + ChatWave); both CV summaries generic; all links checked 200
