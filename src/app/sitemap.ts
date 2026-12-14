@@ -1,8 +1,9 @@
 import type { MetadataRoute } from 'next';
 import { connection } from 'next/server';
 import { allOpenJobIds } from '@/server/services/jobs';
+import { SITE_URL } from '@/lib/site';
 
-const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
+const base = SITE_URL;
 
 /** /sitemap.xml: every open job, so search engines can find them. Built per request (not at build time). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

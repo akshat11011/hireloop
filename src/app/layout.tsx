@@ -4,10 +4,11 @@ import Link from 'next/link';
 import { Suspense } from 'react';
 import { UserNav } from '@/components/UserNav';
 import './globals.css';
+import { SITE_URL } from '@/lib/site';
 
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
+const siteUrl = SITE_URL;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

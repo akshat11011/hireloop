@@ -2,7 +2,7 @@
 
 Applicants search jobs, upload a PDF resume once, apply in one click and follow each application from **Applied → Shortlisted → Interview → Offer**. Recruiters create a company page, post jobs and move candidates through a pipeline.
 
-**Live demo:** _coming soon_ · one-click demo logins on the login page (the demo recruiter is read-only; sign up as a recruiter to try everything)
+**Live demo:** https://hireloop-eight-rho.vercel.app · one-click demo logins on the login page (the demo recruiter is read-only; sign up as a recruiter to try everything)
 
 ![Home page](docs/screenshots/home.png)
 

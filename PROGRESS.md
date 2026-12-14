@@ -17,8 +17,8 @@ Rules: no fabricated claims on the CV; no `Co-Authored-By: Claude` lines in comm
 ## Phase 2: Ship
 - [x] CI workflow, README with screenshots, HOW_IT_WORKS.md
 - [x] GitHub repo github.com/akshat11011/hireloop pushed; CI green (run 49324730177)
-- [ ] Vercel deploy (user: import repo; env MONGODB_URI = Atlas db `hireloop`, SEED_IF_EMPTY=true, NEXT_PUBLIC_SITE_URL)
-- [ ] Live test + README live link
+- [x] Vercel deploy: https://hireloop-eight-rho.vercel.app (Atlas db `hireloop`, seeded)
+- [x] Live test (browser: search, JSON-LD, demo logins, read-only recruiter, resume access 404 for strangers, log out everywhere) + README live link
 
 ## Phase 3: CVs
 - [ ] MERN CV (`MERN/CV`): only ShopNest + HireLoop
