@@ -16,7 +16,7 @@ Rules: no fabricated claims on the CV; no `Co-Authored-By: Claude` lines in comm
 
 ## Phase 2: Ship
 - [x] CI workflow, README with screenshots, HOW_IT_WORKS.md
-- [ ] GitHub repo (user creates `hireloop`, I push)
+- [x] GitHub repo github.com/akshat11011/hireloop pushed; CI green (run 49324730177)
 - [ ] Vercel deploy (user: import repo; env MONGODB_URI = Atlas db `hireloop`, SEED_IF_EMPTY=true, NEXT_PUBLIC_SITE_URL)
 - [ ] Live test + README live link
 
